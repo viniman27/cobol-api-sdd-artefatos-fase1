@@ -1,0 +1,18 @@
+{
+  "feature_name": "semantic-validation-auth-code-generation",
+  "artifact_type": "semantic-validation",
+  "pipeline_stage": 8,
+  "capability": "auth-code-generation",
+  "upstream_specs": ["adapter-behavior-auth-code-generation", "api-contract-auth-code-generation"],
+  "created_at": "2026-07-21T00:00:00.000Z",
+  "updated_at": "2026-07-21T00:00:00.000Z",
+  "language": "pt-BR",
+  "phase": "tasks-generated",
+  "approvals": {
+    "requirements": { "generated": true, "approved": true },
+    "design": { "generated": true, "approved": true },
+    "tasks": { "generated": true, "approved": true }
+  },
+  "gate": { "completeness_gate_passed": true, "gate_review_date": "2026-07-21", "blocking_gaps": [] },
+  "ready_for_implementation": true
+}

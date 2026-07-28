@@ -1,0 +1,31 @@
+{
+  "feature_name": "capability-selection-account-balance",
+  "artifact_type": "capability-selection",
+  "pipeline_stage": 2,
+  "capability": "account-balance",
+  "upstream_specs": ["pipeline-scope-account-balance"],
+  "created_at": "2026-07-20T00:00:00.000Z",
+  "updated_at": "2026-07-20T00:00:00.000Z",
+  "language": "pt-BR",
+  "phase": "gate-approved",
+  "approvals": {
+    "requirements": {
+      "generated": true,
+      "approved": true
+    },
+    "design": {
+      "generated": true,
+      "approved": true
+    },
+    "tasks": {
+      "generated": true,
+      "approved": true
+    }
+  },
+  "gate": {
+    "completeness_gate_passed": true,
+    "gate_review_date": "2026-07-20",
+    "blocking_gaps": []
+  },
+  "ready_for_implementation": true
+}

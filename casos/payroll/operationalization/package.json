@@ -1,0 +1,14 @@
+{
+  "name": "payroll-processing-operationalization",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Operacionalização (estágios 7-8): wrapper Node->COBOL (login+menu) sobre o payroll legado nao modificado, expondo o contrato openapi.yaml, com suite transferivel.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build-cobol.js",
+    "start": "node src/app.js",
+    "test": "node --test test/transferable.test.js",
+    "fuzz": "node test/property-fuzz.js"
+  },
+  "engines": { "node": ">=20" }
+}

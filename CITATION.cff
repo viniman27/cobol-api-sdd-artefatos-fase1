@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: >-
+  Artefatos da Fase 1: extração e construção de APIs a partir de sistemas
+  legados COBOL com LLMs sob uma abordagem specification-driven
+message: >-
+  Se você usar estes artefatos, cite o trabalho conforme os metadados abaixo.
+type: software
+authors:
+  - family-names: Assumpção de Araújo
+    given-names: Vinícius
+    affiliation: Universidade de Brasília (UnB), PPCA
+abstract: >-
+  Artefatos de reprodução do estudo multi-caso de replicação da Fase 1: os oito
+  artefatos formais do pipeline specification-driven para cada um dos três casos
+  COBOL, os adaptadores que executam o legado não modificado, as suítes de teste
+  transferíveis, os harnesses de fuzzing baseado em propriedades, e os três
+  instrumentos independentes de caso (protocolo pré-registrado da linha de base
+  de RQ2, experimento de transferibilidade e instrumento de apuração de custo).
+keywords:
+  - modernização de sistemas legados
+  - COBOL
+  - large language models
+  - extração de API
+  - specification-driven development
+  - estudo multi-caso
+license: MIT
+version: "1.0.0-qualificacao"
+date-released: "2026-07-30"
+
+repository-code: "https://github.com/viniman27/cobol-api-sdd-artefatos-fase1"
+
+# TODO: preencher após publicar o release e o depósito no Zenodo
+# doi: 10.5281/zenodo.XXXXXXX

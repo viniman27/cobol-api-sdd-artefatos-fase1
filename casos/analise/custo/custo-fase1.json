@@ -1,0 +1,321 @@
+{
+  "transcript": "/Users/viniciusassumpcao/.claude/projects/-Users-viniciusassumpcao-Documents-C-digos-Mestrado-com-spec/69853466-cba8-4385-87c0-63e0f847b17e.jsonl",
+  "janela": {
+    "inicio": "2026-07-06T20:26:25.777Z",
+    "fim": "2026-07-21T15:27:19.238Z"
+  },
+  "total": {
+    "input_tokens": 179802,
+    "output_tokens": 2079506,
+    "cache_creation_input_tokens": 13252330,
+    "cache_read_input_tokens": 860396308
+  },
+  "por_caso": {
+    "(pré-execução / framework)": {
+      "input_tokens": 14238,
+      "output_tokens": 2626,
+      "cache_creation_input_tokens": 91772,
+      "cache_read_input_tokens": 37580
+    },
+    "account-balance": {
+      "input_tokens": 58749,
+      "output_tokens": 1164432,
+      "cache_creation_input_tokens": 5872383,
+      "cache_read_input_tokens": 320161518
+    },
+    "payroll": {
+      "input_tokens": 35474,
+      "output_tokens": 429186,
+      "cache_creation_input_tokens": 2945394,
+      "cache_read_input_tokens": 262772609
+    },
+    "bams": {
+      "input_tokens": 66885,
+      "output_tokens": 302179,
+      "cache_creation_input_tokens": 3347345,
+      "cache_read_input_tokens": 243001427
+    },
+    "(dissertação)": {
+      "input_tokens": 4456,
+      "output_tokens": 181083,
+      "cache_creation_input_tokens": 995436,
+      "cache_read_input_tokens": 34423174
+    }
+  },
+  "por_estagio": {
+    "(sem marcador)": {
+      "input_tokens": 15894,
+      "output_tokens": 16442,
+      "cache_creation_input_tokens": 262345,
+      "cache_read_input_tokens": 1234241
+    },
+    "S2 Capability Selection": {
+      "input_tokens": 13064,
+      "output_tokens": 102950,
+      "cache_creation_input_tokens": 116079,
+      "cache_read_input_tokens": 61391568
+    },
+    "S4 Capability Semantics": {
+      "input_tokens": 9215,
+      "output_tokens": 95330,
+      "cache_creation_input_tokens": 98940,
+      "cache_read_input_tokens": 72303256
+    },
+    "S6 API Contract": {
+      "input_tokens": 16443,
+      "output_tokens": 285934,
+      "cache_creation_input_tokens": 2156934,
+      "cache_read_input_tokens": 112953018
+    },
+    "S3 Legacy Evidence": {
+      "input_tokens": 17408,
+      "output_tokens": 139884,
+      "cache_creation_input_tokens": 138382,
+      "cache_read_input_tokens": 75866700
+    },
+    "S8 Semantic Validation": {
+      "input_tokens": 55064,
+      "output_tokens": 442708,
+      "cache_creation_input_tokens": 6132005,
+      "cache_read_input_tokens": 106912618
+    },
+    "S1 Pipeline Scope": {
+      "input_tokens": 17992,
+      "output_tokens": 332551,
+      "cache_creation_input_tokens": 3234036,
+      "cache_read_input_tokens": 96329740
+    },
+    "S5 Canonical Data Boundary": {
+      "input_tokens": 12593,
+      "output_tokens": 88079,
+      "cache_creation_input_tokens": 93510,
+      "cache_read_input_tokens": 74477754
+    },
+    "S7 Adapter Behavior": {
+      "input_tokens": 8160,
+      "output_tokens": 101615,
+      "cache_creation_input_tokens": 108023,
+      "cache_read_input_tokens": 77413863
+    },
+    "S7-S8 Operacionalização": {
+      "input_tokens": 13969,
+      "output_tokens": 474013,
+      "cache_creation_input_tokens": 912076,
+      "cache_read_input_tokens": 181513550
+    }
+  },
+  "por_modelo": {
+    "claude-fable-5": {
+      "input_tokens": 19060,
+      "output_tokens": 150377,
+      "cache_creation_input_tokens": 1283298,
+      "cache_read_input_tokens": 13790192
+    },
+    "<synthetic>": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "claude-opus-4-8": {
+      "input_tokens": 160742,
+      "output_tokens": 1929129,
+      "cache_creation_input_tokens": 11969032,
+      "cache_read_input_tokens": 846606116
+    }
+  },
+  "por_caso_estagio": {
+    "(pré-execução / framework) | (sem marcador)": {
+      "input_tokens": 14238,
+      "output_tokens": 2626,
+      "cache_creation_input_tokens": 91772,
+      "cache_read_input_tokens": 37580
+    },
+    "account-balance | (sem marcador)": {
+      "input_tokens": 1656,
+      "output_tokens": 13816,
+      "cache_creation_input_tokens": 170573,
+      "cache_read_input_tokens": 1196661
+    },
+    "account-balance | S2 Capability Selection": {
+      "input_tokens": 6889,
+      "output_tokens": 68939,
+      "cache_creation_input_tokens": 81453,
+      "cache_read_input_tokens": 21621260
+    },
+    "account-balance | S4 Capability Semantics": {
+      "input_tokens": 2884,
+      "output_tokens": 51262,
+      "cache_creation_input_tokens": 55605,
+      "cache_read_input_tokens": 21100842
+    },
+    "account-balance | S6 API Contract": {
+      "input_tokens": 5513,
+      "output_tokens": 110262,
+      "cache_creation_input_tokens": 1259702,
+      "cache_read_input_tokens": 29258988
+    },
+    "account-balance | S3 Legacy Evidence": {
+      "input_tokens": 6697,
+      "output_tokens": 81682,
+      "cache_creation_input_tokens": 86408,
+      "cache_read_input_tokens": 20631050
+    },
+    "account-balance | S8 Semantic Validation": {
+      "input_tokens": 9069,
+      "output_tokens": 264371,
+      "cache_creation_input_tokens": 3409476,
+      "cache_read_input_tokens": 57049054
+    },
+    "account-balance | S1 Pipeline Scope": {
+      "input_tokens": 13572,
+      "output_tokens": 282086,
+      "cache_creation_input_tokens": 533473,
+      "cache_read_input_tokens": 46864646
+    },
+    "account-balance | S5 Canonical Data Boundary": {
+      "input_tokens": 6620,
+      "output_tokens": 44978,
+      "cache_creation_input_tokens": 51053,
+      "cache_read_input_tokens": 21542113
+    },
+    "account-balance | S7 Adapter Behavior": {
+      "input_tokens": 2858,
+      "output_tokens": 50418,
+      "cache_creation_input_tokens": 53516,
+      "cache_read_input_tokens": 23737403
+    },
+    "account-balance | S7-S8 Operacionalização": {
+      "input_tokens": 2991,
+      "output_tokens": 196618,
+      "cache_creation_input_tokens": 171124,
+      "cache_read_input_tokens": 77159501
+    },
+    "payroll | S7-S8 Operacionalização": {
+      "input_tokens": 8004,
+      "output_tokens": 177633,
+      "cache_creation_input_tokens": 293124,
+      "cache_read_input_tokens": 78803186
+    },
+    "payroll | S1 Pipeline Scope": {
+      "input_tokens": 1659,
+      "output_tokens": 24172,
+      "cache_creation_input_tokens": 23204,
+      "cache_read_input_tokens": 20559996
+    },
+    "payroll | S8 Semantic Validation": {
+      "input_tokens": 2503,
+      "output_tokens": 72973,
+      "cache_creation_input_tokens": 2486997,
+      "cache_read_input_tokens": 24860382
+    },
+    "payroll | S2 Capability Selection": {
+      "input_tokens": 3324,
+      "output_tokens": 16811,
+      "cache_creation_input_tokens": 13732,
+      "cache_read_input_tokens": 15975175
+    },
+    "payroll | S3 Legacy Evidence": {
+      "input_tokens": 6807,
+      "output_tokens": 30366,
+      "cache_creation_input_tokens": 23441,
+      "cache_read_input_tokens": 24534098
+    },
+    "payroll | S4 Capability Semantics": {
+      "input_tokens": 3022,
+      "output_tokens": 21703,
+      "cache_creation_input_tokens": 17087,
+      "cache_read_input_tokens": 22807601
+    },
+    "payroll | S5 Canonical Data Boundary": {
+      "input_tokens": 2995,
+      "output_tokens": 22130,
+      "cache_creation_input_tokens": 17035,
+      "cache_read_input_tokens": 23237059
+    },
+    "payroll | S6 API Contract": {
+      "input_tokens": 4476,
+      "output_tokens": 40261,
+      "cache_creation_input_tokens": 43614,
+      "cache_read_input_tokens": 27870108
+    },
+    "payroll | S7 Adapter Behavior": {
+      "input_tokens": 2684,
+      "output_tokens": 23137,
+      "cache_creation_input_tokens": 27160,
+      "cache_read_input_tokens": 24125004
+    },
+    "bams | S7-S8 Operacionalização": {
+      "input_tokens": 2293,
+      "output_tokens": 91810,
+      "cache_creation_input_tokens": 342785,
+      "cache_read_input_tokens": 23599783
+    },
+    "bams | S1 Pipeline Scope": {
+      "input_tokens": 2761,
+      "output_tokens": 26293,
+      "cache_creation_input_tokens": 2677359,
+      "cache_read_input_tokens": 28905098
+    },
+    "bams | S8 Semantic Validation": {
+      "input_tokens": 41701,
+      "output_tokens": 34516,
+      "cache_creation_input_tokens": 137708,
+      "cache_read_input_tokens": 14463198
+    },
+    "bams | S2 Capability Selection": {
+      "input_tokens": 2851,
+      "output_tokens": 17200,
+      "cache_creation_input_tokens": 20894,
+      "cache_read_input_tokens": 23795133
+    },
+    "bams | S3 Legacy Evidence": {
+      "input_tokens": 3904,
+      "output_tokens": 27836,
+      "cache_creation_input_tokens": 28533,
+      "cache_read_input_tokens": 30701552
+    },
+    "bams | S4 Capability Semantics": {
+      "input_tokens": 3309,
+      "output_tokens": 22365,
+      "cache_creation_input_tokens": 26248,
+      "cache_read_input_tokens": 28394813
+    },
+    "bams | S5 Canonical Data Boundary": {
+      "input_tokens": 2978,
+      "output_tokens": 20971,
+      "cache_creation_input_tokens": 25422,
+      "cache_read_input_tokens": 29698582
+    },
+    "bams | S6 API Contract": {
+      "input_tokens": 4470,
+      "output_tokens": 33128,
+      "cache_creation_input_tokens": 61049,
+      "cache_read_input_tokens": 33891812
+    },
+    "bams | S7 Adapter Behavior": {
+      "input_tokens": 2618,
+      "output_tokens": 28060,
+      "cache_creation_input_tokens": 27347,
+      "cache_read_input_tokens": 29551456
+    },
+    "(dissertação) | S7-S8 Operacionalização": {
+      "input_tokens": 681,
+      "output_tokens": 7952,
+      "cache_creation_input_tokens": 105043,
+      "cache_read_input_tokens": 1951080
+    },
+    "(dissertação) | S8 Semantic Validation": {
+      "input_tokens": 1791,
+      "output_tokens": 70848,
+      "cache_creation_input_tokens": 97824,
+      "cache_read_input_tokens": 10539984
+    },
+    "(dissertação) | S6 API Contract": {
+      "input_tokens": 1984,
+      "output_tokens": 102283,
+      "cache_creation_input_tokens": 792569,
+      "cache_read_input_tokens": 21932110
+    }
+  }
+}

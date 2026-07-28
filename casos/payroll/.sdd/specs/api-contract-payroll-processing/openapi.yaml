@@ -1,0 +1,103 @@
+openapi: 3.0.3
+info:
+  title: Payroll Processing API
+  version: "1.0.0"
+  description: >
+    Contrato derivado da fronteira canônica da capacidade payroll-processing.
+    Calcula a folha de um funcionário existente para um período (R-1..R-4).
+    Validação de entrada é decisão de modernização (D-1); o net é exposto como
+    observado do legado (D-2), sem correção. Vocabulário de nível de teste.
+paths:
+  /payroll/calculations:
+    post:
+      operationId: calcularFolha
+      summary: Calcula e registra a folha de um funcionário para um período
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/PayrollInput"
+      responses:
+        "200":
+          description: Cálculo realizado (net exposto como observado do legado, D-2)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PayrollResult"
+        "404":
+          description: Funcionário não encontrado
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/EmployeeNotFound"
+        "400":
+          description: Entrada inválida (validação de modernização, D-1)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ValidationError"
+components:
+  schemas:
+    MonetaryValue:
+      type: number
+      minimum: 0
+      multipleOf: 0.01
+      description: Valor monetário não-negativo, 2 casas decimais.
+    PayrollInput:
+      type: object
+      required: [employeeId, daysWorked, overtimeHours, bonus, deductions, month, year]
+      properties:
+        employeeId:
+          type: integer
+          minimum: 0
+          maximum: 99999
+        daysWorked:
+          type: integer
+          minimum: 1
+          maximum: 31
+        overtimeHours:
+          type: number
+          minimum: 0
+          multipleOf: 0.01
+        bonus:
+          $ref: "#/components/schemas/MonetaryValue"
+        deductions:
+          $ref: "#/components/schemas/MonetaryValue"
+        month:
+          type: integer
+          minimum: 1
+          maximum: 12
+        year:
+          type: integer
+          minimum: 1900
+          maximum: 9999
+    PayrollResult:
+      type: object
+      required: [gross, tax, net]
+      properties:
+        gross:
+          $ref: "#/components/schemas/MonetaryValue"
+        tax:
+          $ref: "#/components/schemas/MonetaryValue"
+        net:
+          type: number
+          description: >
+            Salário líquido conforme observado do legado (D-2). O legado computa
+            net = gross - tax - deductions sem guarda; o campo legado é sem sinal.
+    EmployeeNotFound:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+          enum: [employee_not_found]
+    ValidationError:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+          enum: [validation_error]
+        details:
+          type: string

@@ -1,0 +1,38 @@
+openapi: 3.0.3
+info:
+  title: Auth Code Generation API
+  version: "1.0.0"
+  description: >
+    Contrato derivado da fronteira canônica da capacidade auth-code-generation (BAMS).
+    Gera um código de autenticação de 6 dígitos hexadecimais (R-1 formato, R-2 alfabeto).
+    O contrato expressa o formato via pattern, mas NÃO promete unicidade entre chamadas
+    (A-1: colisão de seed) nem distribuição uniforme (A-2: viés de range) — decisão D-1.
+    Essas propriedades são verificadas empiricamente (property-based) no estágio 8.
+    Vocabulário de nível de teste.
+paths:
+  /auth-codes:
+    post:
+      operationId: gerarAuthCode
+      summary: Gera um novo código de autenticação (6 dígitos hex)
+      responses:
+        "201":
+          description: Código gerado
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [authCode]
+                properties:
+                  authCode:
+                    $ref: "#/components/schemas/AuthCode"
+components:
+  schemas:
+    AuthCode:
+      type: string
+      pattern: "^[0-9A-F]{6}$"
+      minLength: 6
+      maxLength: 6
+      description: >
+        Código de 6 caracteres hexadecimais maiúsculos (R-1/R-2). Unicidade e
+        distribuição uniforme NÃO são garantidas pelo contrato (D-1).
+      example: "3F0A9C"

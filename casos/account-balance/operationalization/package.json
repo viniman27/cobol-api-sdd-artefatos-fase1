@@ -1,0 +1,16 @@
+{
+  "name": "account-balance-operationalization",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Operacionalização (estágio 7-8): wrapper Node->COBOL sobre o legado nao modificado, expondo o contrato openapi.yaml, com suite de testes transferivel.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build-cobol.js",
+    "start": "node src/app.js",
+    "test": "node --test test/*.test.js",
+    "fuzz": "node test/property-fuzz.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

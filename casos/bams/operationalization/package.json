@@ -1,0 +1,14 @@
+{
+  "name": "auth-code-generation-operationalization",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Operacionalizacao (estagios 7-8, BAMS): harness Node->COBOL sobre o subprograma createAuthCode legado NAO modificado, expondo o contrato openapi.yaml (POST /auth-codes), com suite transferivel property-based e fuzz.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build-cobol.js",
+    "start": "node src/app.js",
+    "test": "node --test test/transferable.test.js",
+    "fuzz": "node test/property-fuzz.js"
+  },
+  "engines": { "node": ">=20" }
+}

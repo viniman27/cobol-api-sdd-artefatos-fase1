@@ -1,0 +1,18 @@
+{
+  "feature_name": "capability-semantics-payroll-processing",
+  "artifact_type": "capability-semantics",
+  "pipeline_stage": 4,
+  "capability": "payroll-processing",
+  "upstream_specs": ["legacy-evidence-payroll-processing"],
+  "created_at": "2026-07-20T00:00:00.000Z",
+  "updated_at": "2026-07-20T00:00:00.000Z",
+  "language": "pt-BR",
+  "phase": "gate-approved",
+  "approvals": {
+    "requirements": { "generated": true, "approved": true },
+    "design": { "generated": true, "approved": true },
+    "tasks": { "generated": true, "approved": true }
+  },
+  "gate": { "completeness_gate_passed": true, "gate_review_date": "2026-07-20", "blocking_gaps": [] },
+  "ready_for_implementation": false
+}

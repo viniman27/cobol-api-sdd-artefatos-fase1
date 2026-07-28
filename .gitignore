@@ -1,0 +1,11 @@
+# Legados COBOL: obtidos por scripts/fetch-legado.sh, não redistribuídos.
+# Ver NOTICE-legado.md para a justificativa de licenciamento.
+casos/*/legacy-cobol/
+
+# Saídas de compilação e dependências
+casos/*/operationalization/build/
+node_modules/
+*.log
+
+# Sistema operacional
+.DS_Store

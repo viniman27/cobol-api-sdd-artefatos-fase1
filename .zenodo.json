@@ -1,0 +1,26 @@
+{
+  "title": "Artefatos da Fase 1: extração e construção de APIs a partir de sistemas legados COBOL com LLMs sob uma abordagem specification-driven",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "por",
+  "version": "1.0.0-qualificacao",
+  "creators": [
+    {
+      "name": "Assumpção de Araújo, Vinícius",
+      "affiliation": "Universidade de Brasília (UnB), Programa de Pós-Graduação em Computação Aplicada (PPCA)"
+    }
+  ],
+  "keywords": [
+    "modernização de sistemas legados",
+    "COBOL",
+    "large language models",
+    "extração de API",
+    "specification-driven development",
+    "estudo multi-caso",
+    "engenharia reversa",
+    "validação baseada em testes"
+  ],
+  "description": "<p>Artefatos de reprodução do estudo multi-caso de replicação da Fase 1 da dissertação de qualificação <em>Extração e Construção de APIs a partir de Sistemas Legados COBOL com LLMs sob uma Abordagem Specification-Driven</em> (PPCA/UnB, 2026).</p><p>Contém, para cada um dos três casos COBOL (gestão de saldo de conta, folha de pagamento e geração de código de autenticação): os oito artefatos formais do <em>pipeline</em> specification-driven; o adaptador que executa o COBOL legado <strong>não modificado</strong> como oráculo; a suíte de testes transferível fraseada contra o contrato de API; e o <em>harness</em> de <em>fuzzing</em> baseado em propriedades.</p><p>Contém ainda três instrumentos independentes de caso: o protocolo pré-registrado da linha de base de RQ2 (com <em>prompt</em> congelado e rubrica de quinze itens), o experimento de transferibilidade da suíte contra um segundo <em>backend</em>, e o instrumento de apuração de custo por caso e por estágio.</p><p><strong>Sistemas legados de terceiros não são redistribuídos.</strong> São obtidos por <code>scripts/fetch-legado.sh</code> nos <em>commits</em> fixados e verificados byte a byte contra um manifesto SHA-256, por restrição de licença dos repositórios de origem. Ver <code>NOTICE-legado.md</code>.</p><p><strong>Disciplina terminológica:</strong> os relatórios afirmam consistência comportamental para os cenários e propriedades exercitados e confiança baseada em testes, não verificação, equivalência ou preservação de semântica.</p>",
+  "notes": "Reprodução verificada a partir de estado limpo: scripts/fetch-legado.sh seguido de build e execução das suítes reproduz 8/8, 7/7 e 4/4 cenários consistentes. Ambiente do estudo: GnuCOBOL 3.2.0, Node.js 24.15.0, macOS/Apple Silicon."
+}

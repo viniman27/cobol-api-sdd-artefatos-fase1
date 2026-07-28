@@ -1,0 +1,129 @@
+openapi: 3.0.3
+info:
+  title: Account Balance API
+  version: "1.0.0"
+  description: >
+    Contrato derivado da fronteira canônica (estágio 5) da capacidade account-balance.
+    Recurso de saldo singleton (decisão D-1: sem identificador de conta).
+    A rejeição de débito é resultado de negócio (HTTP 200, DebitOutcome.rejected),
+    não erro de transporte (decisão D-3). Vocabulário de nível de teste; nenhuma
+    alegação de verificação/preservação de semântica.
+paths:
+  /balance:
+    get:
+      operationId: getBalance
+      summary: Consulta o saldo corrente (ramo TOTAL; E-7)
+      responses:
+        "200":
+          description: Saldo corrente
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [balance]
+                properties:
+                  balance:
+                    $ref: "#/components/schemas/MonetaryValue"
+  /balance/credit:
+    post:
+      operationId: creditBalance
+      summary: Credita um valor ao saldo (ramo CREDIT; E-8)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AmountRequest"
+      responses:
+        "200":
+          description: Novo saldo após o crédito
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [balance]
+                properties:
+                  balance:
+                    $ref: "#/components/schemas/MonetaryValue"
+        "400":
+          description: Valor inválido
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ValidationError"
+  /balance/debit:
+    post:
+      operationId: debitBalance
+      summary: Debita um valor sob a regra R-1 (ramo DEBIT; E-9, E-10)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AmountRequest"
+      responses:
+        "200":
+          description: >
+            Resultado de negócio do débito (aceito ou rejeitado). A rejeição por
+            fundos insuficientes (R-1) é retornada aqui, não como erro (D-3).
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DebitOutcome"
+        "400":
+          description: Valor inválido
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ValidationError"
+components:
+  schemas:
+    MonetaryValue:
+      type: number
+      minimum: 0
+      maximum: 999999.99
+      multipleOf: 0.01
+      description: Valor monetário não-negativo, 2 casas decimais, máx 999999.99 (E-13).
+    AmountRequest:
+      type: object
+      required: [amount]
+      properties:
+        amount:
+          $ref: "#/components/schemas/MonetaryValue"
+    DebitOutcome:
+      oneOf:
+        - $ref: "#/components/schemas/DebitAccepted"
+        - $ref: "#/components/schemas/DebitRejected"
+      discriminator:
+        propertyName: status
+        mapping:
+          accepted: "#/components/schemas/DebitAccepted"
+          rejected: "#/components/schemas/DebitRejected"
+    DebitAccepted:
+      type: object
+      required: [status, newBalance]
+      properties:
+        status:
+          type: string
+          enum: [accepted]
+        newBalance:
+          $ref: "#/components/schemas/MonetaryValue"
+    DebitRejected:
+      type: object
+      required: [status, reason]
+      properties:
+        status:
+          type: string
+          enum: [rejected]
+        reason:
+          type: string
+          enum: [insufficient_funds]
+    ValidationError:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+          enum: [validation_error]
+        details:
+          type: string
