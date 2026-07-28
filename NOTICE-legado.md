@@ -1,5 +1,10 @@
 # Aviso de licenciamento dos sistemas COBOL legados
 
+> **Escopo da licença deste repositório.** A [MIT](LICENSE) cobre apenas o
+> trabalho próprio do autor: especificações SDD, adaptadores, suítes de teste,
+> *harnesses* de *fuzzing*, instrumentos de análise e documentação. Ela **não**
+> cobre os sistemas COBOL legados de terceiros, tratados a seguir.
+
 Os três sistemas COBOL analisados na Fase 1 são de terceiros e **não são
 redistribuídos neste repositório**. Eles são obtidos diretamente da origem, no
 commit exato usado no estudo, por `scripts/fetch-legado.sh`, que em seguida

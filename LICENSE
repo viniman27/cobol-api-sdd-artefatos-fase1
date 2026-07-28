@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Esta licença cobre APENAS o trabalho próprio do autor contido neste
-repositório: especificações SDD, adaptadores, suítes de teste, harnesses de
-fuzzing, instrumentos de análise e documentação.
-
-NÃO cobre os sistemas COBOL legados de terceiros, que não são redistribuídos
-aqui e possuem licenciamento próprio. Ver NOTICE-legado.md.
