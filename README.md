@@ -1,5 +1,8 @@
 # Artefatos da Fase 1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21648170.svg)](https://doi.org/10.5281/zenodo.21648170)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Artefatos de reprodução da dissertação de qualificação **“Extração e Construção de
 APIs a partir de Sistemas Legados COBOL com LLMs sob uma Abordagem
 Specification-Driven: Um Estudo Multi-Caso”** (PPCA/UnB, 2026).
@@ -113,4 +116,7 @@ ver [NOTICE-legado.md](NOTICE-legado.md).
 
 ## Citação
 
-Ver [CITATION.cff](CITATION.cff).
+Depósito permanente: [`10.5281/zenodo.21648170`](https://doi.org/10.5281/zenodo.21648170)
+(DOI de conceito, resolve sempre para a versão mais recente).
+
+Metadados completos em [CITATION.cff](CITATION.cff).

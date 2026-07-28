@@ -29,5 +29,12 @@ date-released: "2026-07-30"
 
 repository-code: "https://github.com/viniman27/cobol-api-sdd-artefatos-fase1"
 
-# TODO: preencher após publicar o release e o depósito no Zenodo
-# doi: 10.5281/zenodo.XXXXXXX
+# DOI de conceito: resolve sempre para a versão mais recente.
+doi: 10.5281/zenodo.21648170
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21648170
+    description: DOI de conceito (todas as versões)
+  - type: doi
+    value: 10.5281/zenodo.21648171
+    description: DOI desta versão (v1.0.0-qualificacao)
